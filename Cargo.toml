@@ -1,0 +1,7 @@
+[package]
+name = "protocol-fuzzer"
+version = "0.1.0"
+edition = "2021"
+description = "Tiny std-only Minecraft status-packet mutation demo"
+
+[dependencies]
